@@ -1,0 +1,29 @@
+{
+  "name": "mcp-authed",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  "kv_namespaces": [
+    {
+      "binding": "TOKENS_KV",
+      "id": "6b5063ea13d349fc8341499235b58baf"
+    },
+    {
+      "binding": "STATE_KV",
+      "id": "9c4da1a2282f46dd8ddc1b653cb255ac"
+    }
+  ],
+
+  "vars": {
+    // Optional: restrict login to one Google domain, e.g. "example.com"
+    // Leave empty string for no restriction.
+    "ALLOWED_DOMAIN": "1984.vc"
+  }
+
+  // Secrets — set via: wrangler secret put <NAME>
+  // Required:
+  //   GOOGLE_CLIENT_ID
+  //   GOOGLE_CLIENT_SECRET
+  //   JWT_SECRET              (generate: openssl rand -hex 32)
+}
